@@ -27,7 +27,7 @@ function start_page(string $title): void
     echo "<!DOCTYPE html><html><head><meta charset='utf-8'><title>$title</title>";
     echo "<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px}"
         . ".warn{background:#fee;border:1px solid #c33;padding:8px 12px;border-radius:6px}"
-        . "nav a{margin-right:12px}</style></head><body>";
+        . "nav a{margin-right:12px}</style><script src='/assets/ui.js' defer></script></head><body>";
     echo "<p class='warn'>Intentionally vulnerable demo for CloudSentinel DAST testing. Do not expose publicly.</p>";
     echo "<nav><a href='/'>Home</a><a href='/search.php?q=laptop'>Search</a><a href='/user.php?id=1'>User</a>"
         . "<a href='/file.php?name=readme.txt'>Files</a><a href='/lookup.php?host=localhost'>Lookup</a>"
