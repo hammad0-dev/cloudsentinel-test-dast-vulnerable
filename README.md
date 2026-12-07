@@ -10,7 +10,7 @@ The server code is PHP. CloudSentinel's ML SAST covers Python and JavaScript, so
 | CWE-79 | Reflected XSS | `/search.php?q=…` | Payload echoed back unescaped |
 | CWE-79 | Stored XSS | `/guestbook.php` (POST) | Posted payload shown to the next visitor |
 | CWE-78 | OS command injection | `/lookup.php?host=…` | Output of an injected command |
-| CWE-22 | Path traversal | `/file.php?name=…` | `../` reaches files outside `files/` |
+| CWE-22 | Path traversal | `/file.php?name=…` | `../` reaches files outside `files/` |iu
 | CWE-601 | Open redirect | `/go.php?next=…` | `Location` header points to any site |
 | CWE-352 | No CSRF protection | `/guestbook.php` forms | State-changing POST without a token |
 | Passive | Missing security headers, cookie without HttpOnly/Secure/SameSite, `X-Powered-By` | every page | Response headers |
